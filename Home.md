@@ -2,5 +2,5 @@ Welcome to the DriftingDroids wiki!
 
 contents
 
-* [About DriftingDroids](About)
-* [How to use](Usage)
+* [About DriftingDroids](wiki/About)
+* [How to use](wiki/Usage)
