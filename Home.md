@@ -1,7 +1,5 @@
 Welcome to the DriftingDroids wiki!
 
-contents
-
 * [[About]]
 * [[Usage]]
 
