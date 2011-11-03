@@ -2,8 +2,8 @@ Welcome to the DriftingDroids wiki!
 
 contents
 
-* [About DriftingDroids](wiki/About)
-* [How to use](wiki/Usage)
+* [[About]]
+* [[Usage]]
 
-!(wiki/DriftingDroids_20111025_24moves.png)
+[[DriftingDroids_20111025_24moves.png|alt=Screenshot of game with a 24-moves solution]]
 
