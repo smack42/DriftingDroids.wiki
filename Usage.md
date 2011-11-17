@@ -33,13 +33,13 @@ The solver runs in the background whenever you change the starting position (as 
 
 * `hint`  Gives a hint: how many moves are in the solution. Click again to show a second hint: how many moves and how many moved robots are involved in the solution. Click again for the third and last hint: how many moves and which robots are moved in the solution.
 
-* `|&lt;&lt;`  Hide all shown moves.
+* `|<<`  Hide all shown moves.
 
-* `&lt;`  Hide last shown move.
+* `<`  Hide last shown move.
 
-* `&gt;`  Show next move.
+* `>`  Show next move.
 
-* `&gt;&gt;|`  Show all moves.
+* `>>|`  Show all moves.
 
 
 
