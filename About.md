@@ -1,7 +1,7 @@
 [[back Home|Home]]
 
 
-### License
+## License
 
     DriftingDroids - yet another Ricochet Robots solver program.   
     Copyright (C) 2011  Michael Henke <smack42@googlemail.com>   
@@ -21,7 +21,7 @@
 
 
 
-### Acknowledgements
+## Acknowledgements
 
 This program uses the following Java libraries:
 
