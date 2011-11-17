@@ -24,22 +24,22 @@ You can set a game configuration (positions of robots and goal) using these cont
 
 * `Place goal`  First click this button and then select one of the available goals on the board by clicking on it.
 
-* `game ID`  The program generates a unique Game ID for each game configuration, which includes the layout of the 4 board tiles and the positions of robots and goal. You can select a Game ID from the list or you can enter (or copy&paste) a Game ID into this text box. You can copy the Game ID of an interesting game problem and save it in a text file or send it to a friend who can run it in her copy of DriftingDroids.
+* `game ID`  The program generates a unique Game ID for each game configuration, which includes the layout of the 4 board tiles and the positions of robots and goal. You can select a Game ID from the list or you can enter (or copy&amp;paste) a Game ID into this text box. You can copy the Game ID of an interesting game problem and save it in a text file or send it to a friend who can run it in her copy of DriftingDroids.
 
 
 The solver runs in the background whenever you change the starting position (as described above) and presents its results in the lower part of the control area. Use the following controls to examine the computed solutions:
 
-* `select solution`  For some game configurations the solver finds more than one optimal solution. This list of solutions is sorted according to the option `choose solution with any / minimum / maximum number of robots moved` on the Options tab, i.e. the "best" solution is on top of the list. By default (if you don't click on this control) the first solution on this list is selected.
+* `select solution`  For some game configurations the solver finds more than one optimal solution. This list of solutions is sorted according to the option `choose solution with any / minimum / maximum number of robots moved` on the Options tab, i.e. the &quot;best&quot; solution is on top of the list. By default (if you don&#39;t click on this control) the first solution on this list is selected.
 
-* `hint`  Gives a hint: how many moves are in the solution. Click again to show a second hint: how many move and how many moved robots are involved in the solution. Click again for the third and last hint: how many moves and which robots are moved in the solution.
+* `hint`  Gives a hint: how many moves are in the solution. Click again to show a second hint: how many moves and how many moved robots are involved in the solution. Click again for the third and last hint: how many moves and which robots are moved in the solution.
 
-* `|<<`  Hide all shown moves.
+* `|&lt;&lt;`  Hide all shown moves.
 
-* `<`  Hide last shown move.
+* `&lt;`  Hide last shown move.
 
-* `>`  Show next move.
+* `&gt;`  Show next move.
 
-* `>>|`  Show all moves.
+* `&gt;&gt;|`  Show all moves.
 
 
 
