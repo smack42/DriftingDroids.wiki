@@ -4,10 +4,7 @@ Ricochet Robots is a board game designed by Alex Randolph. If you don't know the
 
 DriftingDroids is a computer version of the Ricochet Robots board game. It includes a solver algorithm that finds the optimal solutions for every possible game problem. You can use it as your "trainer" for solo playing or as a "referee" during real board gaming sessions.
 
-A Java SE Runtime Environment
- (JRE version 6 or later) is required to run DriftingDroids. You can download Java [here (oracle.com)](
-http://www.oracle.com/technetwork/java/javase/downloads/index.html
-).
+Java SE Runtime Environment (JRE version 6 or later) is required to run DriftingDroids. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 **[Download current version: DriftingDroids_20111115](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_20111115.zip)**
 
