@@ -6,7 +6,7 @@ DriftingDroids is a computer version of the Ricochet Robots board game. It inclu
 
 Java SE Runtime Environment (JRE version 6 or later) is required to run DriftingDroids. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-**[Download current version: DriftingDroids_20111115](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_20111115.zip)**
+**[Download current version: DriftingDroids_2011-11-15](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_20111115.zip)**
 
 [[How to use|Usage]]
 
