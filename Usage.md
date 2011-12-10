@@ -28,7 +28,7 @@ You can set the positions of robots and goal using these controls:
 
 The solver runs in the background whenever you change the starting position (as described above) and presents its results in the lower part of the control area. Use these controls to examine the computed solutions:
 
-* **select solution**  For some game configurations the solver finds more than one optimal solution. This list of solutions is sorted according to the option **choose solution with any / minimum / maximum number of robots moved** on the Options tab, i.e. the best solution is on top of the list. By default (if you don't click on this control) the first solution on this list is automatically selected.
+* **select solution**  For some game configurations the solver finds more than one optimal solution. This list of solutions is sorted according to the option **prefer solution with minimum / maximum number of robots moved** on the Options tab, i.e. the best solution is on top of the list. By default (if you don't click on this control) the top solution is automatically selected.
 
 * **hint**  Gives a hint: how many moves are in the solution. Click again for a second hint: how many moves and how many moved robots are involved in the solution. Click again for the third hint: how many moves and which robots are moved in the solution.
 
@@ -60,6 +60,11 @@ Select from the list the **number of robots** that will be present on the board.
 
 The solver algorithm currently has two options:
 
-* **choose solution with any / minimum / maximum number of robots moved** If you select **any** then the solver stops searching as soon as it finds a solution. Select **minimum** or **maximum** to let the solver finish the search for all optimal solutions and sort the list of solutions accordingly. (affects list **select solution** on tab **Play game**)
+* **prefer solution with minimum / maximum number of robots moved** Select **minimum** or **maximum** to let the solver finish the search for all optimal solutions and sort the list of solutions accordingly. (affects list **select solution** on tab **Play game**)
 
 * **allow rebound moves** Some people like to play Ricochet Robots by stricter rules that don't allow a robot to move back the way it came. There have been [some discussions](http://boardgamegeek.com/forum/22741/ricochet-robots/rules) about these rebound moves. Using DriftingDroids one can find that rebound moves make some solutions shorter. (example: game ID `0765+42+2E21BD0F+93` has 24-moves optimal solutions when rebound moves are allowed and 26-moves optimal solutions without rebounds)
+
+Currently there is one GUI option:
+
+* **show color names** When active the goals and robots on the board contain the initial letter of their respective color names. The tooltip text, which is shown when the mouse pointer hovers over a goal or robot, contains the full color name.
+
