@@ -14,4 +14,4 @@ Here are some screenshots.
 
 [[img__dd_prepare.png|alt=Screenshot of DriftingDroids in Prepare/Options mode]]
 
-For more info please read the included documentation.
+For more info please read the [documentation](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_doc_1.0.pdf) (it's also included in the download package linked above).
