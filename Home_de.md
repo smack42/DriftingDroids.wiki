@@ -8,7 +8,7 @@ DriftingDroids ist eine Computervariante des Brettspiels Ricochet Robots. Es ent
 
 Java SE Runtime Environment (JRE Version 6 oder neuer) wird benötigt um das Programm zu benutzen. Du kannst Java [hier (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) herunterladen.
 
-**[Download DriftingDroids_1.1 (2012-02-05)](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_1.1.zip)**    
+**[DriftingDroids_1.1 (2012-02-05) herunterladen](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_1.1.zip)**    
 (Komplettpaket: Programm + Dokumentation + Quellcode)
 
 Hier sind ein paar Bildschirmfotos.
