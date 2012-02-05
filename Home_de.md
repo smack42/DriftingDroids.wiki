@@ -1,3 +1,3 @@
-[this page in English](Home)
+[[this page in English|Home]]
 
 TODO: deutsch
