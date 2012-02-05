@@ -1,4 +1,4 @@
-[diese Seite auf deutsch](Home_de)
+[[diese Seite auf Deutsch|Home_de]]
 
 
 Welcome to DriftingDroids!
