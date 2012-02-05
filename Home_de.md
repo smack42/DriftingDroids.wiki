@@ -1,3 +1,20 @@
 [[this page in English|Home]]
 
-TODO: deutsch
+Willkommen zu DriftingDroids!
+
+Ricochet Robots (auch bekannt als Rasende Roboter) ist ein Brettspiel von Alex Randolph. Wenn Du es noch nicht kennen solltest dann kannst Du auf [Wikipedia](https://de.wikipedia.org/wiki/Rasende_Roboter) oder [BoardGameGeek](http://boardgamegeek.com/boardgame/51/ricochet-robots) etwas darüber lesen.
+
+DriftingDroids ist eine Computervariante des Brettspiels Ricochet Robots. Es enthält einen Lösungsalgorithmus der die optimalen Lösungen für jedes Spielproblem findet. Du kannst das Programm als persönlichen Trainer verwenden, der Dir die besten Lösungen zeigt, oder als Schiedsrichter in geselligen Spielrunden mit dem echten Brettspiel.
+
+Java SE Runtime Environment (JRE Version 6 oder neuer) wird benötigt um das Programm zu benutzen. Du kannst Java [hier (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) herunterladen.
+
+**[Download DriftingDroids_1.1 (2012-02-05)](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_1.1.zip)**    
+(Komplettpaket: Programm + Dokumentation + Quellcode)
+
+Hier sind ein paar Bildschirmfotos.
+
+[[img__dd_play_de.png|alt=Ansicht eines Spiels mit teilweise gezeigter Lösung]]     
+
+[[img__dd_prepare_de.png|alt=Ansicht der Seite Spiel vorbereiten / Einstellungen]]
+
+Für mehr Informationen lies bitte die [Dokumentation](https://github.com/downloads/smack42/DriftingDroids/DriftingDroids_Nutzerdokumentation_1.1.pdf). (sie ist auch im Komplettpaket enthalten)
