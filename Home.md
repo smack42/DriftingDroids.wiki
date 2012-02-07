@@ -1,6 +1,5 @@
 [[diese Seite auf Deutsch|Home_de]]
 
-
 Welcome to DriftingDroids!
 
 Ricochet Robots is a board game designed by Alex Randolph. If you don't know the game yet then you can start to read about it at [Wikipedia](https://en.wikipedia.org/wiki/Ricochet_Robot) or [BoardGameGeek](http://boardgamegeek.com/boardgame/51/ricochet-robots).
