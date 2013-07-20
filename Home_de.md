@@ -21,6 +21,8 @@ Hier sind ein paar Bildschirmfotos.
 
 [[img__dd_play_de.png|alt=Ansicht eines Spiels mit teilweise gezeigter Lösung]]     
 
-[[img__dd_prepare_de.png|alt=Ansicht der Seite Spiel vorbereiten / Einstellungen]]
+[[img__dd_prepare_de.png|alt=Ansicht der Seite Spiel vorbereiten]]
+
+[[img__dd_options_de.png|alt=Ansicht der Seite Einstellungen]]
 
 Für mehr Informationen lies bitte die [Dokumentation](https://github.com/smack42/DriftingDroids/raw/master/releases/DriftingDroids_Nutzerdokumentation_1.1.pdf). (sie ist auch im oben genannten Komplettpaket enthalten)
