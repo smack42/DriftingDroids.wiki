@@ -17,6 +17,8 @@ Here are some screenshots.
 
 [[img__dd_play.png|alt=Screenshot of a game with a partially shown solution]]     
 
-[[img__dd_prepare.png|alt=Screenshot of DriftingDroids in Prepare/Options mode]]
+[[img__dd_prepare.png|alt=Screenshot of DriftingDroids in Prepare mode]]
+
+[[img__dd_options.png|alt=Screenshot of DriftingDroids in Options mode]]
 
 For more info please read the [documentation](https://github.com/smack42/DriftingDroids/raw/master/releases/DriftingDroids_user_documentation_1.1.pdf). (it's also included in the all-in-one download package)
