@@ -11,6 +11,8 @@ Willkommen zu DriftingDroids!
 ##[DriftingDroids_1.3 (2013-11-06) herunterladen](https://github.com/smack42/DriftingDroids/releases/download/1.3/DriftingDroids_1.3.zip)
 (Komplettpaket: Programm + Dokumentation + Quellcode)
 
+Die Liste der neuen Funktionen und Änderungen findest Du auf der [releases page (in English)](https://github.com/smack42/DriftingDroids/releases).
+
 alternativer Download:   
 <a title="DriftingDroids, Download bei heise" href="http://www.heise.de/download/driftingdroids-1185447.html"><img alt="DriftingDroids, Download bei heise" title="DriftingDroids, Download bei heise" src="http://www.heise.de/software/icons/download_logo1.png" /></a>
 
