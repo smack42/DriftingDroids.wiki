@@ -11,6 +11,8 @@ Welcome to DriftingDroids!
 ##[Download DriftingDroids_1.3 (2013-11-06)](https://github.com/smack42/DriftingDroids/releases/download/1.3/DriftingDroids_1.3.zip)
 (all-in-one package: program + documentation + source code)
 
+Find the list of new features and other changes at the [releases page](https://github.com/smack42/DriftingDroids/releases).
+
 Here are some screenshots.
 
 [[img__dd_play.png|alt=Screenshot of a game with a partially shown solution]]     
