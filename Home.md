@@ -15,10 +15,10 @@ Find the list of new features and other changes on the [releases page](https://g
 
 Here are some screenshots.
 
-[[img__dd_play.png|alt=Screenshot of a game with a partially shown solution]]     
+[![Screenshot of a game with a partially shown solution](https://github.com/smack42/DriftingDroids/wiki/img__dd_play.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_play.png)
 
-[[img__dd_prepare.png|alt=Screenshot of DriftingDroids in Prepare mode]]
+[![Screenshot of Prepare page](https://github.com/smack42/DriftingDroids/wiki/img__dd_prepare.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_prepare.png)
 
-[[img__dd_options.png|alt=Screenshot of DriftingDroids in Options mode]]
+[![Screenshot of Options page](https://github.com/smack42/DriftingDroids/wiki/img__dd_options.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_options.png)
 
 For more info please read the [documentation](https://github.com/smack42/DriftingDroids/releases/download/1.3.4/DriftingDroids_user_documentation.pdf). (it's also included in the all-in-one download package)
