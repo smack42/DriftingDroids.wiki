@@ -19,10 +19,10 @@ alternativer Download:
 
 Hier sind ein paar Bildschirmfotos.
 
-[[img__dd_play_de.png|alt=Ansicht eines Spiels mit teilweise gezeigter Lösung]]     
+[![Ansicht eines Spiels mit teilweise gezeigter Lösung](https://github.com/smack42/DriftingDroids/wiki/img__dd_play_de.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_play_de.png)
 
-[[img__dd_prepare_de.png|alt=Ansicht der Seite Spiel vorbereiten]]
+[![Ansicht der Seite Spiel vorbereiten](https://github.com/smack42/DriftingDroids/wiki/img__dd_prepare_de.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_prepare_de.png)
 
-[[img__dd_options_de.png|alt=Ansicht der Seite Einstellungen]]
+[![Ansicht der Seite Einstellungen](https://github.com/smack42/DriftingDroids/wiki/img__dd_options_de.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_options_de.png)
 
 Für mehr Informationen lies bitte die [Dokumentation](https://github.com/smack42/DriftingDroids/releases/download/1.3.4/DriftingDroids_Nutzerdokumentation.pdf). (sie ist auch im oben genannten Komplettpaket enthalten)
