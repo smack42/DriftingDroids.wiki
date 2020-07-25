@@ -8,13 +8,10 @@ Willkommen zu DriftingDroids!
 
 **Java** SE Runtime Environment (JRE Version 6 oder neuer) wird benötigt um das Programm zu benutzen. Du kannst Java [hier (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) herunterladen.
 
-## [DriftingDroids_1.3.7 (2018-09-17) herunterladen](https://github.com/smack42/DriftingDroids/releases/download/1.3.7/DriftingDroids_1.3.7.zip)
+## [DriftingDroids_1.3.8 (2020-07-25) herunterladen](https://github.com/smack42/DriftingDroids/releases/download/1.3.8/DriftingDroids_1.3.8.zip)
 (Komplettpaket: Programm + Dokumentation + Quellcode)
 
 Die Liste der neuen Funktionen und Änderungen findest Du auf der [releases page (in English)](https://github.com/smack42/DriftingDroids/releases).
-
-alternativer Download:   
-<a title="DriftingDroids, Download bei heise" href="http://www.heise.de/download/driftingdroids-1185447.html"><img alt="DriftingDroids, Download bei heise" title="DriftingDroids, Download bei heise" src="http://www.heise.de/software/icons/download_logo1.png" /></a>
 
 
 Hier sind ein paar Bildschirmfotos.
@@ -25,4 +22,4 @@ Hier sind ein paar Bildschirmfotos.
 
 [![Ansicht der Seite Einstellungen](https://github.com/smack42/DriftingDroids/wiki/img__dd_options_de.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_options_de.png)
 
-Für mehr Informationen lies bitte die [Dokumentation](https://github.com/smack42/DriftingDroids/releases/download/1.3.7/DriftingDroids_Nutzerdokumentation.pdf). (sie ist auch im oben genannten Komplettpaket enthalten)
+Für mehr Informationen lies bitte die [Dokumentation](https://github.com/smack42/DriftingDroids/releases/download/1.3.8/DriftingDroids_Nutzerdokumentation.pdf). (sie ist auch im oben genannten Komplettpaket enthalten)
