@@ -6,9 +6,9 @@ Willkommen zu DriftingDroids!
 
 **DriftingDroids** ist eine Computervariante des Brettspiels Ricochet Robots. Der enthaltene Lösungsalgorithmus findet die **optimalen Lösungen** für jedes Spielproblem. Du kannst das Programm als persönlichen Trainer verwenden, der Dir die besten Lösungen zeigt, oder als Schiedsrichter in geselligen Spielrunden mit dem echten Brettspiel.
 
-**Java** SE Runtime Environment (JRE Version 8 oder neuer) wird benötigt um das Programm zu benutzen. Du kannst Java [hier (oracle.com)](https://www.oracle.com/java/technologies/javase-downloads.html) oder [hier (adoptopenjdk.net)](https://adoptopenjdk.net/) herunterladen.
+**Java** SE Runtime Environment (JRE Version 8 oder neuer) wird benötigt um das Programm zu benutzen. Du kannst Java [hier (adoptium.net)](https://adoptium.net/) oder [hier (oracle.com)](https://www.oracle.com/java/technologies/downloads/) herunterladen.
 
-## [DriftingDroids_1.3.9 (2020-08-30) herunterladen](https://github.com/smack42/DriftingDroids/releases/download/1.3.9/DriftingDroids_1.3.9.zip)
+## [DriftingDroids_1.3.10 (2022-08-22) herunterladen](https://github.com/smack42/DriftingDroids/releases/download/1.3.10/DriftingDroids_1.3.10.zip)
 (Komplettpaket: Programm + Dokumentation + Quellcode)
 
 Die Liste der neuen Funktionen und Änderungen findest Du auf der [releases page (in English)](https://github.com/smack42/DriftingDroids/releases).
@@ -22,4 +22,4 @@ Hier sind ein paar Bildschirmfotos.
 
 [![Ansicht der Seite Einstellungen](https://github.com/smack42/DriftingDroids/wiki/img__dd_options_de.png)](https://github.com/smack42/DriftingDroids/wiki/img__dd_options_de.png)
 
-Für mehr Informationen lies bitte die [Dokumentation](https://github.com/smack42/DriftingDroids/releases/download/1.3.9/DriftingDroids_Nutzerdokumentation.pdf). (sie ist auch im oben genannten Komplettpaket enthalten)
+Für mehr Informationen lies bitte die [Dokumentation](https://github.com/smack42/DriftingDroids/releases/download/1.3.10/DriftingDroids_Nutzerdokumentation.pdf). (sie ist auch im oben genannten Komplettpaket enthalten)
