@@ -8,7 +8,7 @@ Willkommen zu DriftingDroids!
 
 **Java** SE Runtime Environment (JRE Version 8 oder neuer) wird benötigt um das Programm zu benutzen. Du kannst Java [hier (adoptium.net)](https://adoptium.net/) oder [hier (oracle.com)](https://www.oracle.com/java/technologies/downloads/) herunterladen.
 
-## [DriftingDroids_1.3.10 (2022-08-22) herunterladen](https://github.com/smack42/DriftingDroids/releases/download/1.3.10/DriftingDroids_1.3.10.zip)
+## [DriftingDroids_1.3.11 (2026-05-05) herunterladen](https://github.com/smack42/DriftingDroids/releases/download/1.3.11/DriftingDroids_1.3.11.zip)
 (Komplettpaket: Programm + Dokumentation + Quellcode)
 
 Die Liste der neuen Funktionen und Änderungen findest Du auf der [releases page (in English)](https://github.com/smack42/DriftingDroids/releases).
